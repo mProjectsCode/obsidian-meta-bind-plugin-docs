@@ -106,13 +106,13 @@ export default defineConfig({
 				starlightSiteGraph({
 					graphConfig: {
 						depth: 5,
-						visibilityRules: ['!**/README.md', '!**/readme', '*/api/**'],
+						visibilityRules: ['!**/README.md', '!**/readme/**', '*/api/**'],
 					},
 					trackVisitedPages: 'disable',
 					storageLocation: 'none',
 					sitemapConfig: {
 						contentRoot: './src/content/docs',
-						pageInclusionRules: ['!**/README.md', '!**/readme', '**/api/**'],
+						pageInclusionRules: ['!**/README.md', '!**/readme/**', '**/api/**'],
 					},
 				}),
 			],
