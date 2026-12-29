@@ -1,0 +1,31 @@
+---
+title: Multi Line
+description: Multi Line argument reference.
+---
+
+import InputFieldArgumentInfo from '../../../../components/inputField/InputFieldArgumentInfo.astro';
+import InputFieldArgumentAllowedInputFields from '../../../../components/inputField/InputFieldArgumentAllowedInputFields.astro';
+import InputFieldArgumentValuesInfo from '../../../../components/inputField/InputFieldArgumentValuesInfo.astro';
+import { InputFieldArgumentType } from '../../../../config/static.js';
+
+<InputFieldArgumentInfo type={InputFieldArgumentType.MULTI_LINE}></InputFieldArgumentInfo>
+
+### Description
+
+The `multiLine` argument lets you enter multiple lines of text in a single list item.
+
+Using `multiLine` without a value is equivalent to `multiLine(true)`. Omit the argument or use `multiLine(false)` for single-line input.
+
+### Values
+
+<InputFieldArgumentValuesInfo type={InputFieldArgumentType.MULTI_LINE}></InputFieldArgumentValuesInfo>
+
+### Allowed Input Fields
+
+<InputFieldArgumentAllowedInputFields type={InputFieldArgumentType.MULTI_LINE}></InputFieldArgumentAllowedInputFields>
+
+### Examples
+
+```meta-bind
+INPUT[list(showcase, multiLine):list]
+```
